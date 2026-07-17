@@ -1,0 +1,1 @@
+import{t as e}from"./ktxTextureLoader-DP2YAw0C.js";export{e as _KTXTextureLoader};

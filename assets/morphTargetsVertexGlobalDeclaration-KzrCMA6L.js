@@ -1,0 +1,1 @@
+import{t as e}from"./morphTargetsVertexGlobalDeclaration-CZXFlf_m.js";export{e as morphTargetsVertexGlobalDeclaration};

@@ -1,0 +1,1 @@
+import{t as e}from"./background.vertex-xaYsxQqD.js";export{e as backgroundVertexShaderWGSL};

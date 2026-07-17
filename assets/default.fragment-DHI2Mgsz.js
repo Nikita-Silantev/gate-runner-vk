@@ -1,0 +1,1 @@
+import{t as e}from"./default.fragment-DaxbDqRF.js";export{e as defaultPixelShaderWGSL};

@@ -1,0 +1,1 @@
+import{t as e}from"./lightUboDeclaration-CnOpO_Ss.js";export{e as lightUboDeclaration};

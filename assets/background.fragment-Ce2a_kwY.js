@@ -1,0 +1,1 @@
+import{t as e}from"./background.fragment-BJIDCrj4.js";export{e as backgroundPixelShaderWGSL};

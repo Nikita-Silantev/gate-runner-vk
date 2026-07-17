@@ -1,0 +1,1 @@
+import{t as e}from"./lightFragmentDeclaration-Sv3pysFb.js";export{e as lightFragmentDeclaration};

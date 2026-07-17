@@ -1,0 +1,1 @@
+import{t as e}from"./morphTargetsVertexGlobalDeclaration-DNBDgaf2.js";export{e as morphTargetsVertexGlobalDeclarationWGSL};

@@ -1,0 +1,1 @@
+import{t as e}from"./color.vertex-CQ-rRTgt.js";export{e as colorVertexShaderWGSL};

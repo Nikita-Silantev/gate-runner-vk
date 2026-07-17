@@ -1,0 +1,1 @@
+import{t as e}from"./bonesVertex-Dh0ji-iz.js";export{e as bonesVertexWGSL};

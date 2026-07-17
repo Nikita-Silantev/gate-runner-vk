@@ -1,0 +1,1 @@
+import{t as e}from"./lightVxUboDeclaration-D_yciggv.js";export{e as lightVxUboDeclarationWGSL};

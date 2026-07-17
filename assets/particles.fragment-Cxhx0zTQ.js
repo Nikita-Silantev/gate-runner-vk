@@ -1,0 +1,1 @@
+import{t as e}from"./particles.fragment-CMMTeAwz.js";export{e as particlesPixelShaderWGSL};

@@ -1,0 +1,1 @@
+import{t as e}from"./sprites.vertex-CYto9UHR.js";export{e as spritesVertexShaderWGSL};

@@ -1,0 +1,1 @@
+import{t as e}from"./particles.fragment-BP6IzMmy.js";export{e as particlesPixelShader};

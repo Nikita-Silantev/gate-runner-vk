@@ -1,0 +1,1 @@
+import{t as e}from"./color.fragment-CzCE9kYZ.js";export{e as colorPixelShader};

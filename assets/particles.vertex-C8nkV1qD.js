@@ -1,0 +1,1 @@
+import{t as e}from"./particles.vertex-DnzBUwSR.js";export{e as particlesVertexShader};

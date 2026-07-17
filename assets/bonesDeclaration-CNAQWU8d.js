@@ -1,0 +1,1 @@
+import{t as e}from"./bonesDeclaration-CrF4NLLU.js";export{e as bonesDeclarationWGSL};

@@ -1,0 +1,1 @@
+import{t as e}from"./mesh.vertexData.functions-bZ2N41vs.js";export{e as OptimizeIndices};

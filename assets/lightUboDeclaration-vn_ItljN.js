@@ -1,0 +1,1 @@
+import{t as e}from"./lightUboDeclaration-Ciu4sS67.js";export{e as lightUboDeclarationWGSL};

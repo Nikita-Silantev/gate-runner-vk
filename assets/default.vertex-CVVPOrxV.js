@@ -1,0 +1,1 @@
+import{t as e}from"./default.vertex-7m17bMPQ.js";export{e as defaultVertexShaderWGSL};

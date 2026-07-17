@@ -1,0 +1,1 @@
+import{t as e}from"./background.vertex-BD4c6Ko4.js";export{e as backgroundVertexShader};

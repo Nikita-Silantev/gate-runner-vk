@@ -1,0 +1,1 @@
+import{t as e}from"./procedural.vertex-DXqUKtb9.js";export{e as proceduralVertexShaderWGSL};

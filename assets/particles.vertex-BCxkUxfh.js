@@ -1,0 +1,1 @@
+import{t as e}from"./particles.vertex-2eTipp8P.js";export{e as particlesVertexShaderWGSL};

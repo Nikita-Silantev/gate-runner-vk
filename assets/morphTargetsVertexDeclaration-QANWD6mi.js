@@ -1,0 +1,1 @@
+import{t as e}from"./morphTargetsVertexDeclaration-CiBt_l6D.js";export{e as morphTargetsVertexDeclarationWGSL};

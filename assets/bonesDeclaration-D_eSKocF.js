@@ -1,0 +1,1 @@
+import{t as e}from"./bonesDeclaration-nsPPRupf.js";export{e as bonesDeclaration};
